@@ -1,0 +1,41 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="600" fill="#0E0E10"/>
+  <!-- Subtle architectural grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/>
+    <line x1="200" y1="0" x2="200" y2="600"/>
+    <line x1="400" y1="0" x2="400" y2="600"/>
+    <line x1="600" y1="0" x2="600" y2="600"/>
+    <line x1="800" y1="0" x2="800" y2="600"/>
+    <line x1="1000" y1="0" x2="1000" y2="600"/>
+  </g>
+  <!-- Optical Vision Rings -->
+  <circle cx="600" cy="300" r="210" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <circle cx="600" cy="300" r="155" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="600" cy="300" r="95" stroke="#CF1830" stroke-width="2.5"/>
+  <circle cx="600" cy="300" r="42" fill="#CF1830" fill-opacity="0.18" stroke="#CF1830" stroke-width="2"/>
+  <circle cx="600" cy="300" r="7" fill="#CF1830"/>
+  <!-- Motion Vectors & Bounding Reticle -->
+  <path d="M180 420 L340 280 L470 330 L600 300 L760 220 L920 265 L1040 175" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.5"/>
+  <path d="M180 420 L340 280 L470 330" stroke="#CF1830" stroke-width="2"/>
+  <g fill="#FFFFFF">
+    <circle cx="340" cy="280" r="5"/>
+    <circle cx="470" cy="330" r="5"/>
+    <circle cx="760" cy="220" r="5"/>
+    <circle cx="920" cy="265" r="5"/>
+    <circle cx="1040" cy="175" r="5"/>
+  </g>
+  <!-- Corner Crosshairs -->
+  <g stroke="#CF1830" stroke-width="2">
+    <path d="M475 205 V180 H500"/>
+    <path d="M725 205 V180 H700"/>
+    <path d="M475 395 V420 H500"/>
+    <path d="M725 395 V420 H700"/>
+  </g>
+  <!-- Telemetry Labels -->
+  <text x="56" y="72" fill="#FFFFFF" fill-opacity="0.6" font-family="monospace" font-size="18" letter-spacing="3">IEEE 2026 // CROWD DENSITY &amp; MOTION</text>
+  <text x="56" y="544" fill="#FFFFFF" fill-opacity="0.55" font-family="monospace" font-size="16" letter-spacing="2">YOLOV8 • RESNET • OPENCV • PYTORCH</text>
+  <text x="1144" y="544" text-anchor="end" fill="#CF1830" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="2">CGPA 8.5 // AIML</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" fill="#E6E3DC"/>
+  <!-- Architectural grid -->
+  <g stroke="#141414" stroke-opacity="0.06" stroke-width="1">
+    <line x1="150" y1="0" x2="150" y2="1200"/>
+    <line x1="600" y1="0" x2="600" y2="1200"/>
+    <line x1="1050" y1="0" x2="1050" y2="1200"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+    <line x1="0" y1="1050" x2="1200" y2="1050"/>
+  </g>
+  <!-- Tablet Mockup -->
+  <rect x="210" y="150" width="780" height="840" rx="34" fill="#141414" stroke="#2B2B2E" stroke-width="8"/>
+  <rect x="238" y="178" width="724" height="784" rx="20" fill="#F8F7F4"/>
+  <!-- Top Bar -->
+  <circle cx="282" cy="222" r="8" fill="#CF1830"/>
+  <text x="304" y="228" fill="#141414" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="1.5">SUPPORT-LLM // PEFT LORA</text>
+  <rect x="780" y="204" width="144" height="32" rx="16" fill="#141414"/>
+  <text x="852" y="225" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="bold">VRAM -68%</text>
+  <line x1="270" y1="258" x2="930" y2="258" stroke="#141414" stroke-opacity="0.1"/>
+  <!-- PEFT Telemetry Cards -->
+  <rect x="274" y="286" width="204" height="106" rx="12" fill="#FFFFFF" stroke="#141414" stroke-opacity="0.1"/>
+  <text x="296" y="320" fill="#141414" fill-opacity="0.55" font-family="monospace" font-size="13">ADAPTER</text>
+  <text x="296" y="358" fill="#141414" font-family="monospace" font-size="24" font-weight="bold">LoRA r=16</text>
+  <rect x="498" y="286" width="204" height="106" rx="12" fill="#FFFFFF" stroke="#141414" stroke-opacity="0.1"/>
+  <text x="520" y="320" fill="#141414" fill-opacity="0.55" font-family="monospace" font-size="13">TRAINABLE</text>
+  <text x="520" y="358" fill="#CF1830" font-family="monospace" font-size="24" font-weight="bold">0.62%</text>
+  <rect x="722" y="286" width="204" height="106" rx="12" fill="#FFFFFF" stroke="#141414" stroke-opacity="0.1"/>
+  <text x="744" y="320" fill="#141414" fill-opacity="0.55" font-family="monospace" font-size="13">DOMAIN</text>
+  <text x="744" y="358" fill="#141414" font-family="monospace" font-size="22" font-weight="bold">Student Care</text>
+  <!-- Conversational Interface Cards -->
+  <rect x="360" y="428" width="566" height="114" rx="16" fill="#ECEAE4"/>
+  <text x="392" y="466" fill="#141414" fill-opacity="0.5" font-family="monospace" font-size="13">STUDENT QUERY</text>
+  <text x="392" y="502" fill="#141414" font-family="sans-serif" font-size="20">Overwhelmed ahead of finals and</text>
+  <text x="392" y="528" fill="#141414" font-family="sans-serif" font-size="20">struggling to sleep properly.</text>
+
+  <rect x="274" y="570" width="590" height="224" rx="16" fill="#141414"/>
+  <circle cx="308" cy="608" r="6" fill="#CF1830"/>
+  <text x="326" y="613" fill="#FFFFFF" fill-opacity="0.6" font-family="monospace" font-size="13">FINE-TUNED ASSISTANT (PEFT)</text>
+  <text x="302" y="654" fill="#FFFFFF" font-family="sans-serif" font-size="20">That sounds heavy to carry right before</text>
+  <text x="302" y="684" fill="#FFFFFF" font-family="sans-serif" font-size="20">exams. Let's break tonight down into</text>
+  <text x="302" y="714" fill="#FFFFFF" font-family="sans-serif" font-size="20">one small reset and a realistic sleep</text>
+  <text x="302" y="744" fill="#FFFFFF" font-family="sans-serif" font-size="20">window first.</text>
+  <!-- Token / Weight Visual Bar -->
+  <rect x="274" y="828" width="652" height="96" rx="14" fill="#FFFFFF" stroke="#141414" stroke-opacity="0.1"/>
+  <text x="302" y="862" fill="#141414" fill-opacity="0.55" font-family="monospace" font-size="13">OPEN-WEIGHT MODEL • FROZEN BASE + PEFT WEIGHTS</text>
+  <rect x="302" y="882" width="596" height="14" rx="7" fill="#E6E3DC"/>
+  <rect x="302" y="882" width="46" height="14" rx="7" fill="#CF1830"/>
+  <text x="210" y="1085" fill="#141414" fill-opacity="0.55" font-family="monospace" font-size="18" letter-spacing="2">02 // PYTHON • PYTORCH • TRANSFORMERS • PEFT</text>
+</svg>

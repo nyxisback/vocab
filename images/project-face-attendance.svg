@@ -1,0 +1,57 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" fill="#E3E6EC"/>
+  <!-- Architectural grid -->
+  <g stroke="#141414" stroke-opacity="0.06" stroke-width="1">
+    <line x1="200" y1="0" x2="200" y2="1200"/>
+    <line x1="600" y1="0" x2="600" y2="1200"/>
+    <line x1="1000" y1="0" x2="1000" y2="1200"/>
+    <line x1="0" y1="200" x2="1200" y2="200"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+    <line x1="0" y1="1000" x2="1200" y2="1000"/>
+  </g>
+  <!-- Frameless Monitor -->
+  <rect x="130" y="200" width="940" height="670" rx="18" fill="#101114" stroke="#2D3038" stroke-width="6"/>
+  <rect x="150" y="220" width="900" height="630" rx="8" fill="#0B0C0E"/>
+  <!-- Header -->
+  <text x="190" y="268" fill="#FFFFFF" font-family="monospace" font-size="18" font-weight="bold" letter-spacing="2">ATTENDANCE // LIVENESS VERIFICATION</text>
+  <rect x="820" y="242" width="190" height="34" rx="6" fill="#CF1830"/>
+  <text x="915" y="264" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="bold">ANTI-SPOOF: PASS</text>
+  <!-- Geometric Facial Landmark Mesh -->
+  <g transform="translate(230, 320)">
+    <rect width="380" height="470" rx="12" fill="#14161B" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <!-- Reticle corners -->
+    <path d="M56 96 V66 H86 M324 96 V66 H294 M56 374 V404 H86 M324 374 V404 H294" stroke="#CF1830" stroke-width="2.5"/>
+    <!-- Face contour polygon -->
+    <polygon points="190,104 268,142 292,232 270,320 225,368 190,382 155,368 110,320 88,232 112,142" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.5" fill="none"/>
+    <!-- Landmark triangulation -->
+    <polyline points="112,142 190,170 268,142" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1"/>
+    <polyline points="190,170 190,260 155,316 225,316 190,260" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1"/>
+    <!-- Eyes & EAR highlight -->
+    <polygon points="124,205 148,195 170,205 148,215" stroke="#CF1830" stroke-width="2" fill="#CF1830" fill-opacity="0.15"/>
+    <polygon points="210,205 232,195 256,205 232,215" stroke="#CF1830" stroke-width="2" fill="#CF1830" fill-opacity="0.15"/>
+    <!-- Landmark Dots -->
+    <g fill="#FFFFFF">
+      <circle cx="190" cy="104" r="3"/><circle cx="268" cy="142" r="3"/><circle cx="112" cy="142" r="3"/>
+      <circle cx="292" cy="232" r="3"/><circle cx="88" cy="232" r="3"/><circle cx="190" cy="260" r="4" fill="#CF1830"/>
+      <circle cx="155" cy="316" r="3"/><circle cx="225" cy="316" r="3"/><circle cx="190" cy="382" r="3"/>
+    </g>
+    <text x="24" y="446" fill="#FFFFFF" fill-opacity="0.65" font-family="monospace" font-size="13">68-PT LANDMARKS • BLINK DETECTED</text>
+  </g>
+  <!-- Right EAR Signal & Verification Log -->
+  <rect x="638" y="320" width="372" height="230" rx="12" fill="#14161B" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="666" y="358" fill="#FFFFFF" fill-opacity="0.55" font-family="monospace" font-size="13">EYE ASPECT RATIO (EAR) SIGNAL</text>
+  <polyline points="666,435 710,435 735,432 752,495 772,435 835,435 855,432 872,495 892,435 982,435" stroke="#CF1830" stroke-width="3" fill="none"/>
+  <line x1="666" y1="470" x2="982" y2="470" stroke="#FFFFFF" stroke-opacity="0.25" stroke-dasharray="5 5"/>
+  <text x="666" y="526" fill="#FFFFFF" font-family="monospace" font-size="15">EAR: 0.31 • THRESH: 0.22 • LIVE</text>
+
+  <rect x="638" y="574" width="372" height="216" rx="12" fill="#14161B" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="666" y="612" fill="#FFFFFF" fill-opacity="0.55" font-family="monospace" font-size="13">SESSION LOG</text>
+  <text x="666" y="654" fill="#FFFFFF" font-family="monospace" font-size="15">[OK] Identity Match: 99.1%</text>
+  <text x="666" y="688" fill="#CF1830" font-family="monospace" font-size="15">[OK] Blink Liveness Verified</text>
+  <text x="666" y="722" fill="#FFFFFF" fill-opacity="0.7" font-family="monospace" font-size="15">[OK] Photo Spoof Rejected</text>
+  <text x="666" y="756" fill="#FFFFFF" fill-opacity="0.7" font-family="monospace" font-size="15">[OK] Attendance Marked</text>
+  <!-- Monitor Stand -->
+  <rect x="545" y="870" width="110" height="105" fill="#B8BCC4"/>
+  <rect x="445" y="975" width="310" height="14" rx="7" fill="#9DA2AC"/>
+  <text x="130" y="1085" fill="#141414" fill-opacity="0.55" font-family="monospace" font-size="18" letter-spacing="2">03 // PYTHON • OPENCV • JAVASCRIPT • HTML/CSS</text>
+</svg>
